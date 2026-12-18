@@ -1,5 +1,8 @@
 # 🔒 MÓDULO 1: SEGURANÇA DA INFORMAÇÃO
 
+> **Em resumo:** segurança da informação é o conjunto de hábitos e regras que protege dados, sistemas e pessoas — senhas fortes, cuidado com golpes e resposta rápida a incidentes.
+
+
 Bem-vindo ao Módulo 1 do Guia de Proteção de Dados para o Setor Público. Este módulo aborda os conceitos fundamentais de Segurança da Informação, essenciais para proteger os dados dos cidadãos e garantir a integridade dos serviços públicos.
 
 ## 📋 Visão Geral do Módulo
