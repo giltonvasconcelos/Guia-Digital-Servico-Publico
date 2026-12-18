@@ -1,5 +1,8 @@
 # 📘 MÓDULO 2: LGPD (LEI GERAL DE PROTEÇÃO DE DADOS)
 
+> **Em resumo:** a LGPD regula como o poder público cuida dos dados pessoais dos cidadãos — coletar só o necessário, usar para a finalidade declarada e garantir os direitos de cada pessoa.
+
+
 Bem-vindo ao Módulo 2 do Guia de Proteção de Dados para o Setor Público. Este módulo aborda a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e sua aplicação no serviço público.
 
 ## 📋 Visão Geral do Módulo
