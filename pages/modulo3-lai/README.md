@@ -1,5 +1,8 @@
 # 📢 MÓDULO 3: LAI (LEI DE ACESSO À INFORMAÇÃO)
 
+> **Em resumo:** a LAI garante o direito do cidadão de acessar informações públicas — a regra é a publicidade, e o sigilo é exceção fundamentada em lei.
+
+
 Bem-vindo ao Módulo 3 do Guia de Proteção de Dados para o Setor Público. Este módulo aborda a Lei de Acesso à Informação (Lei nº 12.527/2011) e sua relação com a proteção de dados.
 
 ## 📋 Visão Geral do Módulo
