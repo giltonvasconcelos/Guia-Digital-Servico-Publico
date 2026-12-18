@@ -1,5 +1,8 @@
 # 💡 MÓDULO 4: INOVAÇÃO E NOVAS TECNOLOGIAS
 
+> **Em resumo:** inovação no serviço público é usar tecnologia com critério — automatizar o repetitivo, manter o juízo humano e devolver tempo ao cidadão.
+
+
 Bem-vindo ao Módulo 4 do Guia de Proteção de Dados para o Setor Público. Este módulo aborda as tendências de inovação tecnológica e como conciliá-las com a proteção de dados e a ética no serviço público.
 
 ## 📋 Visão Geral do Módulo
