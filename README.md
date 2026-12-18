@@ -1,14 +1,20 @@
 # 🏛️ Guia de Transformação Digital no Serviço Público
 
-Bem-vindo ao **Guia Completo sobre Segurança da Informação, LGPD, LAI e Inovação no Serviço Público**.  
+Bem-vindo ao **Guia Completo sobre Segurança da Informação, LGPD, LAI, Inovação e Qualidade da Informação no Serviço Público**.
 Este material foi desenvolvido para apoiar gestores, servidores e cidadãos na compreensão dos principais pilares da transformação digital, garantindo eficiência, transparência e proteção de dados.
 
-## 📘 E-book: Apresentação do Curso
+> **Está começando do zero?** Este guia é a camada de aprofundamento. Para os conceitos básicos em linguagem simples, com exemplos do dia a dia, comece pelo **guia essencial de Competências Digitais** e depois volte aqui para aprofundar cada tema.
 
-Antes de mergulhar nos módulos, que tal conhecer a visão geral do nosso conteúdo?  
-Baixe o **E-book de Apresentação do Curso** e entenda como a transformação digital pode revolucionar o serviço público, com exemplos práticos, desafios e oportunidades.
+> **Quer aprender com acompanhamento?** O curso **Competências Digitais para o Serviço Público** (30h, 5 módulos, certificado) aprofunda estes temas com aulas, exercícios comentados e cenários reais. O acesso é divulgado na plataforma de cursos do projeto.
 
-➡️ [**Clique aqui para acessar o E-book**](#) *(https://github.com/giltonvasconcelos/Projeto-E-book-FIO-Universia-Bootcamp/blob/main/output/ebook.pdf)*
+## 🧭 Por onde começar
+
+1. **Nunca estudou o assunto?** Leia o guia essencial (conceitos básicos) e depois o Módulo 1 deste guia.
+2. **Trabalha com dados de cidadãos?** Vá direto ao Módulo 2 (LGPD) e ao Módulo 5 (qualidade da informação).
+3. **Cuida de transparência ou atendimento ao cidadão?** Comece pelo Módulo 3 (LAI).
+4. **Quer o percurso completo?** Siga os módulos na ordem, de 1 a 5 — use os botões "Anterior/Próximo" no fim de cada página.
+
+💡 **Dica de leitura:** use os botões **A− / A+** no canto da tela para ajustar o tamanho da letra ao seu conforto.
 
 
 ---
@@ -21,7 +27,8 @@ Este guia reúne os principais temas que sustentam essa jornada:
 - **Segurança da Informação**: proteger dados e sistemas contra ameaças.  
 - **LGPD (Lei Geral de Proteção de Dados)**: garantir privacidade e direitos dos titulares.  
 - **LAI (Lei de Acesso à Informação)**: assegurar transparência e acesso às informações públicas.  
-- **Inovação e Novas Tecnologias**: aplicar soluções digitais para melhorar serviços e políticas públicas.  
+- **Inovação e Novas Tecnologias**: aplicar soluções digitais para melhorar serviços e políticas públicas.
+- **Papel, Qualidade e Consolidação da Informação**: coletar bem, conferir na origem e decidir com dados confiáveis.
 
 ---
 
@@ -70,20 +77,12 @@ Este guia reúne os principais temas que sustentam essa jornada:
 - Garantir **proteção de dados e privacidade**.  
 - Estimular a **inovação responsável**.  
 
-## 🎯 Objetivos do Guia
-
-- Apoiar a modernização da gestão pública.  
-- Promover transparência e participação social.  
-- Garantir proteção de dados e privacidade.  
-- Estimular a inovação responsável.
 ---
 
 ## 🚀 Acesse o Curso Completo
 
-Quer se aprofundar ainda mais?  
-Inscreva-se no nosso **Curso Completo de Transformação Digital no Serviço Público** e tenha acesso a vídeos, materiais complementares, estudos de caso e certificado ao final.
-
-➡️ [**Clique aqui para acessar o curso**](#) *(substitua pelo link real de acesso ao curso)*
+Quer se aprofundar ainda mais?
+O curso **Competências Digitais para o Serviço Público** reúne estes cinco temas em aulas curtas, exercícios comentados, cenários reais e certificado ao final — na plataforma de cursos do projeto.
 
 ## 📚 Referências
 

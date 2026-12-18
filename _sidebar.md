@@ -1,3 +1,5 @@
+* **[🏠 INÍCIO — POR ONDE COMEÇAR](/)**
+
 * **[🔒 MÓDULO 1: SEGURANÇA DA INFORMAÇÃO](/pages/modulo1-seguranca/README.md)**
   * [🔐 Fundamentos de Segurança](/pages/modulo1-seguranca/fundamentos.md)
   * [⚠️ Principais Ameaças](/pages/modulo1-seguranca/ameacas.md)
@@ -32,3 +34,10 @@
   * [⚖️ Ética e Proteção de Dados](/pages/modulo4-inovacao/etica.md)
   * [🏆 Casos de Sucesso e Boas Práticas](/pages/modulo4-inovacao/casos.md)
   * [🚀 Futuro da Proteção de Dados no Setor Público](/pages/modulo4-inovacao/futuro.md)
+
+* **[📋 MÓDULO 5: PAPEL, QUALIDADE E CONSOLIDAÇÃO](/pages/modulo5-qualidade/README.md)**
+  * [📝 Coleta de Dados no Papel e no Digital](/pages/modulo5-qualidade/coleta.md)
+  * [✅ Qualidade da Informação: Conferir na Origem](/pages/modulo5-qualidade/qualidade.md)
+  * [🗂️ Consolidação: da Lista Solta à Base Única](/pages/modulo5-qualidade/consolidacao.md)
+
+* **[🌐 SITES OFICIAIS](/pages/sites-oficiais.md)**

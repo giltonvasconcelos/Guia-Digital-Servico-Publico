@@ -123,5 +123,28 @@
     <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
     <script src="//unpkg.com/docsify-pagination/dist/docsify-pagination.min.js"></script>
     <script src="//unpkg.com/docsify/lib/plugins/search.min.js"></script>
+
+    <!-- Controle de tamanho de letra (acessibilidade) -->
+    <div id="font-controls" aria-label="Tamanho da letra">
+      <button type="button" id="font-minus" aria-label="Diminuir a letra">A−</button>
+      <button type="button" id="font-plus" aria-label="Aumentar a letra">A+</button>
+    </div>
+    <script>
+      (function () {
+        var KEY = "guia-font-size";
+        var size = parseInt(localStorage.getItem(KEY) || "19", 10);
+        function apply() {
+          document.documentElement.style.setProperty("--base-font-size", size + "px");
+          localStorage.setItem(KEY, String(size));
+        }
+        document.getElementById("font-plus").addEventListener("click", function () {
+          size = Math.min(26, size + 1); apply();
+        });
+        document.getElementById("font-minus").addEventListener("click", function () {
+          size = Math.max(15, size - 1); apply();
+        });
+        apply();
+      })();
+    </script>
   </body>
 </html>
