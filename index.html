@@ -33,19 +33,10 @@
     <meta name="twitter:title" content="Guia Digital Serviço Público" />
     <meta name="twitter:image" content="/public/img/metatag.png" />
 
-    <link
-      rel="stylesheet"
-      data-style-group="themeable"
-      media="(prefers-color-scheme: dark) and (max-width: 0px)"
-      href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css"
-    />
-    <link
-      rel="stylesheet"
-      data-style-group="themeable"
-      media="(prefers-color-scheme: light)"
-      href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple.css"
-    />
-    <link rel="stylesheet" href="/public/css/styles.css" />
+    
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+    <link rel="stylesheet" href="public/css/styles.css" />
     <!-- Adicionando Font Awesome para o ícone de casa -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
     <link rel="icon" type="image/ico" href="/public/img/favicon.ico" />
@@ -93,6 +84,12 @@
       .markdown-section{color:#16324f}
       .markdown-section blockquote{border-left:5px solid #2e9e63;background:#fff}
       .home-button{background-color:#2e9e63 !important}
+
+      .sidebar{width:300px !important;background:#16324f !important;color:#d7e5f2 !important}
+      .sidebar-toggle{background:#16324f !important}
+      .content{left:300px !important;background:#f4f7fb}
+      body.close .content{left:0 !important}
+      @media(max-width:768px){.sidebar{width:260px !important}.content{left:0 !important}}
 </style>
   </head>
   <body>
