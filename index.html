@@ -89,16 +89,16 @@
       .sidebar-toggle{background:#16324f !important}
       .content{left:300px !important;background:#f4f7fb}
       body.close .content{left:0 !important}
-      @media(max-width:768px){.sidebar{width:260px !important}.content{left:0 !important}}
+      @media(max-width:768px){.content{left:0 !important}}
 
       /* Menu funcional: botao visivel e clicavel */
       .sidebar-toggle{position:fixed !important;left:12px !important;top:12px !important;bottom:auto !important;
       width:48px !important;height:48px !important;padding:12px !important;background:#2e9e63 !important;
       border-radius:12px !important;z-index:1001 !important;cursor:pointer}
-      .sidebar-toggle span{background:#fff !important}
-      body.close .sidebar{transform:translateX(-300px)}
+      .sidebar-toggle span{background:#fff !important;display:block !important;width:22px !important;height:3px !important;margin:4px auto !important}
+      
       .sidebar{transition:transform .25s ease;z-index:1000}
-      @media(max-width:768px){body.close .sidebar{transform:translateX(-260px)}}
+      
 </style>
   </head>
   <body>
