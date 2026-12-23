@@ -99,6 +99,15 @@
       
       .sidebar{transition:transform .25s ease;z-index:1000}
       
+
+      /* Acessibilidade sem sobrepor o botao inicial */
+      #font-controls{position:fixed !important;right:14px !important;bottom:84px !important;z-index:1001 !important;
+      display:flex !important;gap:8px !important}
+      #font-controls button{width:48px !important;height:48px !important;border-radius:50% !important;
+      border:2px solid #24507e !important;background:#fff !important;color:#16324f !important;
+      font-weight:700 !important;font-size:16px !important;cursor:pointer;
+      box-shadow:0 2px 8px rgba(0,0,0,.18)}
+      .home-button{bottom:20px !important;right:20px !important;z-index:1000 !important}
 </style>
   </head>
   <body>
