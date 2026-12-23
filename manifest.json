@@ -1,0 +1,15 @@
+{
+  "name": "Guia Digital Serviço Público",
+  "short_name": "Guia Digital",
+  "description": "Guia de Transformação Digital no Serviço Público: segurança, LGPD, LAI e qualidade da informação.",
+  "lang": "pt-BR",
+  "start_url": "./?v=pwa1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#16324f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

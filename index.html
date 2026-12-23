@@ -42,6 +42,11 @@
     <link rel="icon" type="image/ico" href="/public/img/favicon.ico" />
 
     <title>Guia Digital Serviço Público</title>
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#16324f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
 
     <!-- Estilo personalizado para o botão home -->
     <style>
@@ -108,6 +113,11 @@
       font-weight:700 !important;font-size:16px !important;cursor:pointer;
       box-shadow:0 2px 8px rgba(0,0,0,.18)}
       .home-button{bottom:20px !important;right:20px !important;z-index:1000 !important}
+
+      /* Busca sem ficar sob o botao do menu */
+      .sidebar{padding-top:76px !important}
+      .search{margin:0 16px 12px !important}
+      .search input{border-radius:12px !important;padding:12px 14px !important;width:100% !important}
 </style>
   </head>
   <body>
@@ -176,5 +186,6 @@
         apply();
       })();
     </script>
-  </body>
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}</script>
+</body>
 </html>
