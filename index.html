@@ -36,7 +36,7 @@
     <link
       rel="stylesheet"
       data-style-group="themeable"
-      media="(prefers-color-scheme: dark)"
+      media="(prefers-color-scheme: dark) and (max-width: 0px)"
       href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-dark.css"
     />
     <link
@@ -78,7 +78,22 @@
       .home-button i {
         font-size: 24px;
       }
-    </style>
+    
+      /* Paleta GV: menu azul-marinho, leitura clara (aprovado 23/12/2026) */
+      :root{--theme-color:#24507e;--base-background-color:#f4f7fb;--base-color:#16324f;
+      --heading-color:#16324f;--link-color:#24507e;--sidebar-background:#16324f;
+      --sidebar-nav-link-color:#d7e5f2;--sidebar-nav-link-color--active:#ffffff;
+      --sidebar-nav-link-background-color--active:#2e9e63;--sidebar-name-color:#ffffff;
+      --base-font-size:18px;--base-line-height:1.65}
+      .sidebar{background:#16324f !important}
+      .sidebar .app-name,.sidebar h1{color:#fff !important}
+      .sidebar-nav a{color:#d7e5f2 !important;border-radius:10px}
+      .sidebar-nav li.active>a,.sidebar-nav a:hover{background:#2e9e63 !important;color:#fff !important}
+      body{background:#f4f7fb !important}
+      .markdown-section{color:#16324f}
+      .markdown-section blockquote{border-left:5px solid #2e9e63;background:#fff}
+      .home-button{background-color:#2e9e63 !important}
+</style>
   </head>
   <body>
     <main id="app"></main>
